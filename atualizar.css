@@ -1,0 +1,23 @@
+h1{
+    text-align: center;
+}
+body{
+    background-color: red;
+}
+form{
+    text-align: center;
+    margin-left: 38%;
+    background-color: gray;
+    width: 500px;
+    height: 350px;
+    border-radius: 10px;
+}
+
+table{
+    text-align: center;
+    margin-left: 38%;
+    background-color: aliceblue;
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+}

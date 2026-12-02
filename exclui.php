@@ -3,16 +3,16 @@
 	<head>
 		<meta charset="utf-8"/>
 		<title>Deletar Registros</title>
-		<link rel="stylesheet" type="text/css" href="formata.css"/>
+		<link rel="stylesheet" type="text/css" href="exclui.css"/>
 	</head>
     <body>
         <h1>Excluir Registros</h1>
-        <hr/>
+        <hr/><br>
         <form method="post" action="exclui.php">             
             <label for="txtcodi">Código do registro a ser apagado:</label>                 
             <input type="text" name="txtcodi" id="txtcodi" class="codigo"/>
             <input type="submit" name="bt" value="Confirma"/> 
-            <input type="button" value="Menu" onClick="location.href='index.html'"/>
+            <input type="button" value="Menu" onClick="location.href='index.html'"/><br><br>
         </form>
         
         <?php 

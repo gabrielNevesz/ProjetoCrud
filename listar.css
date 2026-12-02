@@ -1,33 +1,24 @@
-* {
-    padding: 0px;
-    margin: 0px;
-}
-body{
-    background-color: red;
-}
 h1{
     text-align: center;
 }
-h2{
-    text-align: center;
+
+body{
+    background-color: purple;
 }
 
-.bgl{
-    background-color:whitesmoke;
-    width: 600px;
-    height: 600px;
-    margin-left: 700px;
-    margin-top: 100px;
-    border-radius: 20px;
+table{
+    margin-left: 23%;
+    text-align: center;
+    background-color: aliceblue;
+    width: 1000px;
+    height: 250px;
+    border-radius: 10px;
 }
 
 a{
-    margin-left: 980px;
-    background-color: green;
-    height: 40px;
-    width: 20px;
-}
-
-ol {
-    list-style: none;
+    background-color:red;
+    margin-left: 48%;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
 }

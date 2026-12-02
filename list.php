@@ -1,12 +1,11 @@
 <?php
-    echo "<link rel='stylesheet' type='text/css' href='formata.css'/>";
-   	include 'conexao.php';
-	$nome=$_POST['txtpesq'];
-    $pesq=$cmd->query("select * from tbprojeto where nome_p like '$nome%'");
-	$total_registros =$pesq->rowCount();
+    echo "<link rel='stylesheet' type='text/css' href='listar.css'/>";
+    include 'conexao.php';
+	$listar=$cmd->query("select * from tbprojeto");
+	$total_registros=$listar->rowCount();
     if ($total_registros > 0)
-     {
-        echo "<h1>Resultado do Filtro Aplicado</h1>";
+    {
+        echo "<h1>Listar Registros</h1>";
         echo "<hr/>";
         echo "<table>";
         echo "<tr>
@@ -23,7 +22,7 @@
                 <th>Nascimento</th>
               </tr>";
 				
-        while($linha=$pesq->fetch(PDO::FETCH_ASSOC))
+        while($linha=$listar->fetch(PDO::FETCH_ASSOC))
         {
             $vcodi=$linha['codi_p'];
             $vnome=$linha['nome_p'];
@@ -42,13 +41,13 @@
 		}
 	    echo "</table>";
         echo "<br/><br/>";
-        echo "<a class='botao_menu' href='pesq.html'>Nova Pesquisa</a>";/*ou window.history.back()*/
+        echo "<a class='botao_menu' href='index.html'>Menu</a>";/*ou window.history.back()*/
 	}
     else
     {
-        echo "<script language=javascript> 
-                alert('Não existem registros para exibir!!!'); 
-                location.href='pesq.html'; 
-            </script>";
+        echo "<script language=javascript>
+                window.alert('Não existem registros para exibir!!!');
+                location.href='index.html'; 
+              </script>";
     }
 ?>

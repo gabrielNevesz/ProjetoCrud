@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pesq.css">
     <title>Pesquisar</title>
 </head>
 <body>
-    <form action="list.php" method="post" >
-        <h1>Pesquisar Usuários</h1>
+    <h1>Pesquisar Usuários</h1> <br><br>
+    <form action="crud_listar.php" method="post" >
+
 
         <label>Pesquisar Usuários</label>
         <input type="text" name="txtpesq" id="txtpesq">
         <br><br>
-        <a href="list.php"><input type="submit" value="pesquisar"></a>
+        <input type="submit" value="pesquisar">
         <input type="reset" value="limpar" name="txtreset" id="txtreset">
         <a href="index.html"><input type="submit" value="voltar" name="txtvolt" id="txtvolt"></a>
 

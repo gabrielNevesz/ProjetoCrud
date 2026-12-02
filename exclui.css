@@ -1,0 +1,13 @@
+body{
+    text-align: center;
+    background-color: darkcyan;
+}
+table{
+    text-align: center;
+    background-color: darksalmon;
+    width: 500px;
+    height: 400px;
+    margin-left: 37%;
+    border-radius: 8px;
+    box-shadow: 10px;
+}
